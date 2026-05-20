@@ -1,0 +1,24 @@
+# Ignore common OS files
+.DS_Store
+Thumbs.db
+
+# PHP specific
+/vendor/
+composer.lock
+
+# Node.js artifacts (if any)
+node_modules/
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+# IDE/editor settings
+.idea/
+.vscode/
+
+# Build artifacts
+public/css/
+public/js/
